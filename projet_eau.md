@@ -1,4 +1,4 @@
-wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux et des facteurs que nous avons jugé pertinent
+wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux des 27 états membres de l'union européenne et des facteurs que nous avons et jugerons pertinent
 
 # Objectifs de github
 
