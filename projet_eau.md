@@ -27,7 +27,7 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
          [ Outils de BI / visualisation ] ← ex : Power BI, Superset, Tableau
 
 
-# Dictionnaire des données
+# Dictionnaire de données
 
 # Les sources de données
 
