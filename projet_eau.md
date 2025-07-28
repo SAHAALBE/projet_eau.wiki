@@ -48,9 +48,16 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
 # Les sources de données
 
+  les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse
+
 # DataLake
+
+  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur j'en intègrerai un dans le cadre de la veille technique et technologique. A cet effet, l'ingestion et le nettoyage et la transformation se ferra avec des scripts python.
 
 # DataWarehouse
 
+  On utilisera DuckDb
+
 # Outils de BI / visualisation
+  on verra avec les datascientists
 
