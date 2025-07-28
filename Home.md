@@ -1,2 +1,2 @@
-Bienvenue sur le wiki projet_eau, wiki concernant nos travaux de veille technique et technologique en data
+Bienvenue sur le wiki de l'organisation, celui-ci concernant nos travaux de veille technique et technologique en développement, data et IA
 
