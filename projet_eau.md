@@ -48,6 +48,10 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
   pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas
 
+# Modèle conceptuel de données (MCD)
+  
+  Le présent modèle conceptuel de données suit le formalisme EAR (Entité-Association-Relation)
+
 # Les sources de données
 
   les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
