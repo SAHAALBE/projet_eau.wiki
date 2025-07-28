@@ -50,7 +50,7 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
 # Les sources de données
 
-  les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse
+  les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
 
 # DataLake
 
