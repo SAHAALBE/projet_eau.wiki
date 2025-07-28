@@ -1,6 +1,23 @@
 wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux et des facteurs que nous avons jugé pertinent
 
-# Démarche et objectifs des travaux
+# Démarche et objectifs de github
+
+                        +-------------------------+
+                        |        GitHub           |
+                        |-------------------------|
+                        | - Scripts ETL           |
+                        | - Modèles dbt           |
+                        | - Infra (Terraform)     |
+                        | - Documentation         |
+                        +-----------+-------------+
+                                    |
+                                    ↓
+                          [CI/CD Pipeline (GitHub Actions)]
+                                    ↓
+                  [Déploiement vers Airflow, dbt, etc.]
+                                    ↓
+                      [Traitement & Data Lake & Warehouse]
+
 
 # Architecture Data cible
 
