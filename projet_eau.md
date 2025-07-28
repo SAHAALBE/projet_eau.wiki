@@ -1,6 +1,6 @@
 wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux des 27 états membres de l'union européenne et des facteurs que nous avons jugés et jugerons pertinent.
 
-# Sch&ma d'utilisation de github
+# cas d'utilisation de github
 
                         +-------------------------+
                         |        GitHub           |
