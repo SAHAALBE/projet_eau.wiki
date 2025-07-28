@@ -54,7 +54,7 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
 # DataLake
 
-  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur j'en intègrerai un dans le cadre de la veille technique et technologique. A cet effet, l'ingestion et le nettoyage et la transformation se ferra avec des scripts python.
+  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur nous en intègrerons un dans le cadre de de notre veille technique et technologique. A cet effet, l'ingestion, le nettoyage et la transformation se ferront avec des scripts python.
 
 # DataWarehouse
 
