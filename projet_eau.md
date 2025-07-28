@@ -1,6 +1,7 @@
-Cette section comporte les informations liées à la base de données du projet
+wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux et des facteurs que nous avons jugé pertinent
 
 # Dictionnaire de données
 
+# DataWarehouse
 
-# modèle conceptuel de données
+pour le moment on utilisera postgresql comme datawarehouse, on basculera sur un datawarehouse comme duckdb ou apache druid selon le besoin
