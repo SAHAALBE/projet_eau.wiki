@@ -76,6 +76,10 @@ commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la comman
 
   les sources de données sont pour le moment les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
 
+# Base de données
+
+  on utilisera PostGreSQl
+
 # DataLake
 
   pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur nous en intègrerons un dans le cadre de de notre veille technique et technologique. A cet effet, l'ingestion, le nettoyage et la transformation se ferront avec des scripts ETL python.
