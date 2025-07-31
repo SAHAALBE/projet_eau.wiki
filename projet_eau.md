@@ -46,7 +46,7 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
 # Dictionnaire de données
 
-  pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas
+  pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas.
 
 # Modèle conceptuel de données (MCD)
   
