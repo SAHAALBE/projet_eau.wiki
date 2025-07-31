@@ -1,4 +1,4 @@
-wiki concernant le projet de veille technolique data sur la corrélation entre la qualité des eaux des 27 états membres de l'union européenne et des facteurs que nous avons jugés et jugerons pertinent.
+wiki concernant le projet de veille technologique sur la corrélation entre la qualité des eaux des 27 états membres de l'union européenne et des facteurs que nous avons jugés et jugerons pertinents.
 
 # cas d'utilisation de github
 
@@ -70,9 +70,11 @@ commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la comman
 
 # Schéma en étoile / flocon
 
+  Le présent modèle conceptuel de données suit le formalisme d'un schéma en étoile / flocon avec des tables de dimensions et de faits
+
 # Les sources de données
 
-  les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
+  les sources de données sont pour le moment les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
 
 # DataLake
 
