@@ -48,7 +48,6 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
   pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas.
   
-  <html><head></head><body>
 Table | Nom du champ | Type de données | Taille / Format | Obligatoire | Clé primaire | Clé étrangère | Description | Contraintes / Valeurs possibles | Exemple
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 utilisateurs | id_utilisateur | INT | - | Oui | ✅ Oui | - | Identifiant unique de l'utilisateur | AUTO_INCREMENT, unique | 1
@@ -64,8 +63,6 @@ commandes | utilisateur_id | INT | - | Oui | ❌ Non | ✅ Réf. utilisateurs.id
 commandes | produit_id | INT | - | Oui | ❌ Non | ✅ Réf. produits.id_produit | Référence au produit | Doit exister dans produits | 101
 commandes | quantité | INT | - | Oui | ❌ Non | - | Nombre d’exemplaires commandés | >= 1 | 2
 commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la commande | Générée automatiquement | 2024-07-25 09:10:00
-
-</body></html>
 
 # Modèle conceptuel de données (MCD)
   
