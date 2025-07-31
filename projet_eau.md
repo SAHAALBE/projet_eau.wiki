@@ -100,13 +100,17 @@ segment | varchar(50) | Dimension Client | D_CLIENT | Segment marché (Pro / Par
 quantite_vendue | entier | Mesure (Fait) | F_VENTES | Nombre d’unités vendues | 12
 montant_vente | décimal(10,2) | Mesure (Fait) | F_VENTES | Chiffre d’affaires (€) | 459.99
 
-# Modèle conceptuel de données (MCD)
+# Conception de données 
+
+  Les présents modèles conceptuels suivent les formalismes EAR (Entité-Association-Relation) et les formalismes décisionnels
+
+## Modèle conceptuel de données (MCD)
   
-  Le présent modèle conceptuel de données suit le formalisme EAR (Entité-Association-Relation)
+ 
 
-# Schéma en étoile / flocon
+## Schéma en étoile / flocon
 
-  Le présent modèle conceptuel de données suit le formalisme d'un schéma en étoile / flocon avec des tables de dimensions et de faits
+
 
 # Les sources de données
 
