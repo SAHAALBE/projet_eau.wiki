@@ -100,7 +100,7 @@ segment | varchar(50) | Dimension Client | D_CLIENT | Segment marché (Pro / Par
 quantite_vendue | entier | Mesure (Fait) | F_VENTES | Nombre d’unités vendues | 12
 montant_vente | décimal(10,2) | Mesure (Fait) | F_VENTES | Chiffre d’affaires (€) | 459.99
 
-# Conception de données 
+# Conception des structures de données 
 
   Les présents modèles conceptuels suivent les formalismes EAR (Entité-Association-Relation) et les formalismes décisionnels
 
