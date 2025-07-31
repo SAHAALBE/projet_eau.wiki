@@ -46,7 +46,7 @@ wiki concernant le projet de veille technolique data sur la corrélation entre l
 
 # Dictionnaire de données
 
-  pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas.
+  pour le moment un simple fichier suffira, plustard utilisation d'Apache Atlas. Le template ci-dessous est à titre indicatif
   
 Table | Nom du champ | Type de données | Taille / Format | Obligatoire | Clé primaire | Clé étrangère | Description | Contraintes / Valeurs possibles | Exemple
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
