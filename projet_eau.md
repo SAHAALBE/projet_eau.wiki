@@ -68,6 +68,8 @@ commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la comman
   
   Le présent modèle conceptuel de données suit le formalisme EAR (Entité-Association-Relation)
 
+# Schéma en étoile / flocon
+
 # Les sources de données
 
   les sources de données sont les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
