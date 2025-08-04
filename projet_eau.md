@@ -78,13 +78,8 @@ commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la comman
 Nom de la colonne | Type | Rôle | Table/Dimension | Description | Exemple
 -- | -- | -- | -- | -- | --
 id_vente | entier (PK) | Fait (clé) | F_VENTES | Identifiant unique de la vente | 102345
-id_date | entier (FK) | Dimension Temps | D_TEMPS | Clé vers la dimension Temps | 20250101
-jour | tinyint | Détail Dimension Temps | D_TEMPS | Jour du mois | 01
-id_mois | entier (FK) | Détail Dimension Temps | D_TEMPS | Lien vers table Mois (snowflake) | 1
-nom_mois | varchar(15) | Dimension Temps | D_MOIS | Nom du mois | Janvier
-trimestre | tinyint | Dimension Temps | D_MOIS | Trimestre | 1
-annee | smallint | Dimension Temps | D_ANNEE | Année | 2025
-id_produit | entier (FK) | Dimension Produit | D_PRODUIT | Clé vers la dimension Produit | 125
+id_date | entier (FK) | Dimension Temps | D_TEMPS | Clé vers la dimension Temps | 2025
+id_spatialUnits | entier (FK) | Dimension Produit | D_PRODUIT | Clé vers la dimension Produit | 125
 nom_produit | varchar(100) | Détail Produit | D_PRODUIT | Nom du produit | Ordinateur X200
 id_categorie | entier (FK) | Détail Produit | D_PRODUIT | Lien vers catégorie (snowflake) | 10
 categorie | varchar(50) | Dimension Produit | D_CATEGORIE | Catégorie produit | Informatique
