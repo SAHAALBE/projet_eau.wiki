@@ -77,9 +77,9 @@ commandes | date_commande | DATETIME | - | Oui | ❌ Non | - | Date de la comman
 
 Nom de la colonne | Type | Rôle | Table/Dimension | Description | Exemple
 -- | -- | -- | -- | -- | --
-id_vente | entier (PK) | Fait (clé) | F_VENTES | Identifiant unique de la vente | 102345
+id_statistique | entier (PK) | Fait (clé) | F_STATISTIQUES | Identifiant unique de la statistique | 102345
 id_date | entier (FK) | Dimension Temps | D_TEMPS | Clé vers la dimension Temps | 2025
-id_spatialUnits | entier (FK) | Dimension Produit | D_PRODUIT | Clé vers la dimension Produit | 125
+id_spatialUnit | entier (FK) | Dimension Produit | D_PRODUIT | Clé vers la dimension Produit | 125
 nom_produit | varchar(100) | Détail Produit | D_PRODUIT | Nom du produit | Ordinateur X200
 id_categorie | entier (FK) | Détail Produit | D_PRODUIT | Lien vers catégorie (snowflake) | 10
 categorie | varchar(50) | Dimension Produit | D_CATEGORIE | Catégorie produit | Informatique
