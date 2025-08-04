@@ -57,15 +57,15 @@ wiki concernant le projet de veille technologique sur la corrélation entre la q
   
 Table | Nom du champ | Type de données | Taille / Format | Obligatoire | Clé primaire | Clé étrangère | Description | Contraintes / Valeurs possibles | Exemple
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-utilisateurs | id_utilisateur | INT | - | Oui | ✅ Oui | - | Identifiant unique de l'utilisateur | AUTO_INCREMENT, unique | 1
-utilisateurs | nom | VARCHAR | 100 | Oui | ❌ Non | - | Nom de famille | - | Durand
-utilisateurs | email | VARCHAR | 150 | Oui | ❌ Non | - | Adresse email de l'utilisateur | Unique, format email | durand@example.com
-utilisateurs | date_creation | DATETIME | - | Oui | ❌ Non | - | Date de création du compte | Générée automatiquement | 2023-01-15 14:25:00
-produits | id_produit | INT | - | Oui | ✅ Oui | - | Identifiant unique du produit | AUTO_INCREMENT, unique | 101
-produits | nom_produit | VARCHAR | 255 | Oui | ❌ Non | - | Nom du produit | - | Clavier sans fil
-produits | prix | DECIMAL | (10,2) | Oui | ❌ Non | - | Prix unitaire du produit | >= 0 | 49.99
-produits | stock | INT | - | Oui | ❌ Non | - | Quantité disponible | >= 0 | 25
-commandes | id_commande | INT | - | Oui | ✅ Oui | - | Identifiant unique de la commande | AUTO_INCREMENT, unique | 5001
+spatialUnits | spatialUnitIdentifier | INT | - | Oui | ✅ Oui | - | Identifiant unique de l'utilisateur | AUTO_INCREMENT, unique | 1
+spatialUnits | countryCode | VARCHAR | 100 | Oui | ❌ Non | - | Nom de famille | - | Durand
+spatialUnits | spatialUnitName | VARCHAR | 150 | Oui | ❌ Non | - | Adresse email de l'utilisateur | Unique, format email | durand@example.com
+spatialUnits | waterBodyCategory | DATETIME | - | Oui | ❌ Non | - | Date de création du compte | Générée automatiquement | 2023-01-15 14:25:00
+spatialUnits | eeaIndicator | INT | - | Oui | ✅ Oui | - | Identifiant unique du produit | AUTO_INCREMENT, unique | 101
+spatialUnits | phenomenonTimeRefernceYear | VARCHAR | 255 | Oui | ❌ Non | - | Nom du produit | - | Clavier sans fil
+spatialUnits | resultUom | DECIMAL | (10,2) | Oui | ❌ Non | - | Prix unitaire du produit | >= 0 | 49.99
+spatialUnits | lat | INT | - | Oui | ❌ Non | - | Quantité disponible | >= 0 | 25
+spatialUnits | lon | INT | - | Oui | ✅ Oui | - | Identifiant unique de la commande | AUTO_INCREMENT, unique | 5001
 commandes | utilisateur_id | INT | - | Oui | ❌ Non | ✅ Réf. utilisateurs.id_utilisateur | Référence à l'utilisateur | Doit exister dans utilisateurs | 1
 commandes | produit_id | INT | - | Oui | ❌ Non | ✅ Réf. produits.id_produit | Référence au produit | Doit exister dans produits | 101
 commandes | quantité | INT | - | Oui | ❌ Non | - | Nombre d’exemplaires commandés | >= 1 | 2
