@@ -79,7 +79,7 @@ Le shéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/68
 
 # DataLake
 
-  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur nous en intègrerons un dans le cadre de de notre veille technique et technologique. A cet effet, l'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
+  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur nous en intègrerons un dans le cadre de notre veille technique et technologique. A cet effet, l'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
 
 # DataWarehouse
 
