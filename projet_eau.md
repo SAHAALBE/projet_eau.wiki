@@ -46,31 +46,11 @@ wiki concernant le projet de veille technologique sur la corrélation entre la q
 
 # Dictionnaire de données
 
-   Le template suivant servira de modèle pour le dictionnaire de données
-
-Nom de la colonne | Type | Rôle | Table/Dimension | Description | Exemple
--- | -- | -- | -- | -- | --
-id_statistique | entier (PK) | Fait (clé) | F_STATISTIQUES | Identifiant unique de la statistique | 102345
-id_date | entier (FK) | Dimension Temps | D_TEMPS | Clé vers la dimension Temps | 2025
-id_spatialUnit | entier (FK) | Dimension spatiale | D_SPATIALUNIT | Clé vers la dimension spatiale | 125
-lattitude | varchar(100) | Dimension spatiale | D_SPATIALUNIT | latitude de la localité | 35.0002
-longitude | entier (FK) | Dimension spatiale | D_SPATIALUNIT | longitude de la localité | 8.00054
-code_pays | varchar(50) | Dimension spatiale | D_SPATIALUNIT | Code pays | fr
-nom_bassin | entier (FK) | Dimension spatiale | D_SPATIALUNIT | nom du bassin | Danube
-eeaIndicator | varchar(50) | Dimension spatiale | D_SPATIALUNIT | Marque du produit | HP
-category_eau | entier (FK) | Dimension spatiale | D_SPATIALUNIT | Clé vers la dimension Client | 8742
-valeur_moyenne | varchar(100) | Dimension spatiale | D_SPATIALUNIT | valeur moyenne des mesures | Dupont Jean
-id_code_pays | varchar(100) | Dimension population | D_POPULATION | code pays | fr
-nom_pays | varchar(50) | Dimension population | D_POPULATION | pays de la population | France
-id_pays | entier (FK) | Détail Ville | D_VILLE | Lien vers pays (snowflake) | 33
-pays | varchar(50) | Dimension Client | D_PAYS | Pays du client | France
-segment | varchar(50) | Dimension Client | D_CLIENT | Segment marché (Pro / Particulier) | Particulier
-quantite_vendue | entier | Mesure (Fait) | F_VENTES | Nombre d’unités vendues | 12
-montant_vente | décimal(10,2) | Mesure (Fait) | F_VENTES | Chiffre d’affaires (€) | 459.99
+  les types, les structures et les liaisons données sont disponibles sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f 
 
 # Conception des structures de données 
 
-Le shéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f
+Le schéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f
 
 # Les sources de données
 
