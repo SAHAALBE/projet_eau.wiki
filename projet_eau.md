@@ -46,29 +46,29 @@ wiki concernant le projet de veille technologique sur la corrélation entre la q
 
 # Dictionnaire de données
 
-  les types, les structures et les liaisons données sont disponibles sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f 
+  Les types, les structures et les liaisons données sont disponibles sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f 
 
 # Conception des structures de données 
 
-Le schéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f
+  Le schéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6891c5f1dd90d178657aca6f
 
 # Les sources de données
 
-  les sources de données sont pour le moment les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
+  Les sources de données sont pour le moment les csv issues de nos travaux se trouvant sur le drive à l'adresse https://drive.google.com/drive/u/1/folders/1FpZoCprb9E7KKk6wogTnoyM7SlkZeqyi
 
 
 # DataLake
 
-  pour ce projet nous n'avons pas décidé d'utiliser Google drive comme un datalake, dans le futur nous en intègrerons un plus approprié. 
+  Pour ce projet nous avons décidé d'utiliser Google drive comme un datalake, dans le futur nous en intègrerons un plus approprié. 
 
-# l'ingestion, le nettoyage et la transformation
+# L'ingestion, le nettoyage et la transformation
 
-L'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
+  L'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
 
 # DataWarehouse
 
   On utilisera DuckDb
 
 # Outils de BI / visualisation
-  on verra avec les datascientists
+  On verra avec les datascientists
 
