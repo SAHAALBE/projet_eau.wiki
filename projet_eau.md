@@ -59,7 +59,11 @@ Le schéma est disponible sur dbdiagram.io à l'adresse https://dbdiagram.io/d/6
 
 # DataLake
 
-  pour ce projet nous n'avons pas décidé d'utiliser un datalake, dans le futur nous en intègrerons un dans le cadre de notre veille technique et technologique. A cet effet, l'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
+  pour ce projet nous n'avons pas décidé d'utiliser Google drive comme un datalake, dans le futur nous en intègrerons un plus approprié. 
+
+# l'ingestion, le nettoyage et la transformation
+
+L'ingestion, le nettoyage et la transformation se feront avec des scripts ETL python.
 
 # DataWarehouse
 
